@@ -1,4 +1,4 @@
-# [INTEGRATING LUA INTO C++ (PART 1A: INTRODUCTION AND SETTING UP)](https://mansurbm.com/2018/06/16/integrating-lua-with-cpp-part-1a/)
+# INTEGRATING LUA INTO C++ (PART 1A: INTRODUCTION AND SETTING UP)
 
 集成 Lua 到 C++（1A：介绍和安装）
 
@@ -15,7 +15,7 @@ There are plenty of great tutorials out there that teaches on how to integrate C
 
 本篇是我的《集成Lua到C++系列教程》的1a部分。
 
-- [Part 1a: 介绍并安装(本篇)](https://mansurbm.com/2018/06/16/integrating-lua-with-cpp-part-1a/)
+- [Part 1a: 介绍和安装(本篇)](https://mansurbm.com/2018/06/16/integrating-lua-with-cpp-part-1a/)
 - [Part 1b: 基础](https://mansurbm.com/2018/06/17/integrating-lua-with-cpp-part-1b/)
 - [Part 2: 类的交互](https://mansurbm.com/2018/06/23/integrating-lua-with-c-part-2/)
 - [Part 2.5: 为脚本对象添加模板](https://mansurbm.com/2018/06/24/integrating-lua-with-c-part-2_5/)
