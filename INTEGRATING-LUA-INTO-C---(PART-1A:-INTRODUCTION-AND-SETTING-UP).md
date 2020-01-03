@@ -24,7 +24,7 @@ There are plenty of great tutorials out there that teaches on how to integrate C
 
 如今也已经有了很多牛逼的教程教大家如何集成 C++ 和 Lua，但是我感觉这些教程都有点过时了。到了2018年，我感觉有了更好的方法来做这样的工作。像这样，本系列教程区别域其他教程的地方，就在于依赖于使用更新版本的库。
 
-## Why use a scripting language?
+## 1. Why use a scripting language?
 
 Source codes are usually compiled at compile-time while scripting languages are mostly compiled at run-time. As a game gets bigger, one might notice that compiling the entire code-base would take a long time, which results to a huge productivity hit.
 
@@ -38,7 +38,7 @@ Scripting languages also makes it super easy to add modding support to your game
 
 Finally, being able to refresh your code at a press of a button during run-time is really really neat.
 
-## 为啥要使用脚本语言？
+## 1. 为啥要使用脚本语言？
 
 源码通常在编译期编译，而脚本语言在运行时编译。当一个游戏工程的体谅越来越大，有人或许会注意到编译这整个代码库会占用很长的时间，这构成了大规模生产的痛点。
 
@@ -52,23 +52,23 @@ Finally, being able to refresh your code at a press of a button during run-time 
 
 最后，在运行时通过点击某个按钮来实现代码的刷新（热更新）真是灰常灰常优雅。
 
-## Why should I not use a scripting language?
+## 2. Why should I not use a scripting language?
 
 Debugging for scripting languages is a big pain in the ass, unless you are going to make an IDE for your scripting language. It is sadly not as easy to debug as compared to using a host language (like c++), which have so many fancy tools (visual studio, etc.)
 
 The major turn-off for most will be the performance. It is a main issue that scripting languages will always be slower compared to it’s source code equivalent. If speed is a critical must, then it’s better to run everything on the main source code.
 
-## 为啥我不只是用脚本语言？
+## 2. 为啥我不只是用脚本语言？
 
 在脚本语言中调试常常让人菊花一紧（a big pain in the ass 还能是什么？便秘，拉不出，一大坨恶心的东东;)），除非你打算为脚本语言做个IDE。让人忧伤的是，它的调试没法跟一些热门语言（如C++）相比，这些语言都配备很多精心设计的工具（visual studio 等等）。
 
 一个项目，让大多数人失去兴趣的主要因素是其性能。主要问题是，脚本语言通常要比支持它的语言要慢。如果速度是大家追求的关键点，最好的方式是让所有的东西都在主体源码上跑。
 
-## Some prerequisites before we start.
+## 3. Some prerequisites before we start.
 
 一些开始前的必要准备。
 
-### Sol2 Lua Binding Library for C++
+### 3.1 Sol2 Lua Binding Library for C++
 
 Sol2 is a C++ library binding to Lua. It is really easy to set up, and easy to use.
 
@@ -76,7 +76,7 @@ There are plenty of tutorials out there on the github page. If you would like to
 
 Here’s the link!
 
-### Sol2：绑定 Lua 的 C++ 库
+### 3.1 Sol2：绑定 Lua 的 C++ 库
 
 Sol2 是一个绑定 Lua 的 C++ 库. 它的安装相当简单，使用也简单。
 
@@ -84,7 +84,7 @@ Github page上也有了大量的教程。如果你想知道更多，我推荐你
 
 这里是[传送门](https://github.com/ThePhD/sol2)!
 
-### Lua Library
+### 3.2 Lua Library
 
 You’re going to need download the Lua library. You can go to the Lua website and download the library. There’s no need to compile the library. Just download the pre-compiled binaries.
 
@@ -94,7 +94,7 @@ and get the version you need.
 
 Here’s the link!
 
-### Lua 库
+### 3.2 Lua 库
 
 你需要下载 Lua 库。你可以去 Lua 官网下载这个库。也没有必要编译这个库。仅仅下载预编译版的二进制格式即可。
 
@@ -104,7 +104,7 @@ Here’s the link!
 
 这里是[传送门](https://www.lua.org/)!
 
-### Middleclass Library
+### 3.3 Middleclass Library
 
 This is an OOP library for Lua.  It is very lightweight, easy to use, and to set up.
 
@@ -112,7 +112,7 @@ The github page have really good example that shows everything you need to know 
 
 Here’s the link!
 
-### 中间件库
+### 3.3 类库中间件
 
 这是个 Lua 的面向对象库。它非常轻量，安装相当简单，使用也简单。
 
