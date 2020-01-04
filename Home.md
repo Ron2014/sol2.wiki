@@ -2,7 +2,7 @@
 
 [英文原版](https://mansurbm.com/category/tutorials/)
 
-[中英对照翻译版](https://github.com/Ron2014/city/tree/notes/docs/INTEGRATING%20LUA%20INTO%20C%2B%2B)
+[中英对照翻译版](https://github.com/Ron2014/sol2/tree/develop/docs/INTEGRATING%20LUA%20INTO%20C%2B%2B)
 
 PS. 这个网站只有寥寥几篇2018年的文章啊，感觉作者挪窝了。
 
