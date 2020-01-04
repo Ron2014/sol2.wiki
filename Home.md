@@ -6,4 +6,4 @@
 
 PS. 这个网站只有寥寥几篇2018年的文章啊，感觉作者挪窝了。
 
-在他的 [github](https://github.com/mansurbm) 上找到了唯一一个项目，说是 Github page，实际上是教程中的源码文件而已。
+在他的 [github](https://github.com/mansurbm) 上找到了唯一 [repo](https://github.com/MansurBM/LuaCppIntegrationTut)，说是 Github page，实际上是教程中的源码文件而已。
